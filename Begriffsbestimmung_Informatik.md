@@ -1,3 +1,5 @@
+# Begriffsbestimmung Informatik
+
 Die Wissenschaft Informatik befasst sich mit der Darstellung, Speicherung, Übertragung und Verarbeitung von Information.
 
 Dabei untersucht sie die unterschiedlichsten Aspekte:
