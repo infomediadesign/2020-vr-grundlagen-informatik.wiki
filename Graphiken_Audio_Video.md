@@ -61,4 +61,4 @@ https://de.wikipedia.org/wiki/Nyquist-Shannon-Abtasttheorem
 
 https://de.wikipedia.org/wiki/Alphakanal
 
-Im Gegensatz zu "unechter" Transparent durch die Bestimmung eines als transparent geltenden Farbwertes (z.B. Magenta).
+Im Gegensatz zu "unechter" Transparenz durch die Bestimmung eines als transparent geltenden Farbwertes (z.B. Magenta).
