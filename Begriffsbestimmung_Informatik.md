@@ -15,6 +15,6 @@ Die Informatik wird unterteilt in die Teilgebiete theoretische Informatik, prakt
 
 Die Wurzeln der Informatik sind in der Mathematik und in dem parktischen Wunsch nach einer Automatisierung von Berechnungen begründet.
 
-Etymologie
+**Etymologie**
 
 Der Begriff “Informatik” ist auf eine Publikation des Kybernetikers, Nachrichtentechnikers und Informationstheoretikers Karl Steinbuch (1957) zurückführbar.
