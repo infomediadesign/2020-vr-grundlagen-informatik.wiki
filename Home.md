@@ -9,3 +9,5 @@ Dieses Wiki ist ein "lebendes Dokument" und wird im Verlauf der Kurses befüllt.
 [07.01.2020](07_01_2020)
 
 [08.01.2020](08_01_2020)
+
+[09.01.2020](09_01_2020)
