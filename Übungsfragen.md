@@ -13,9 +13,11 @@ Stand: 12. Januar 2020
 
 ## Programmausführung und Hardware
 
-* Wozu dient der [Programmzeiger (auch Programmzähler, Befehlszähler, engl. program Counter)](https://de.wikipedia.org/wiki/Befehlszähler)
-* Wozu dient das [Programmstatuswort (auch Statusregister, Zustandsregister, engl. condition code register (CCR))](https://de.wikipedia.org/wiki/Statusregister)
+* Wozu dient der [Programmzeiger (auch Programmzähler, Befehlszähler, engl. program Counter)](https://de.wikipedia.org/wiki/Befehlszähler) der CPU.
+* Wozu dient das [Programmstatuswort (auch Statusregister, Zustandsregister, engl. condition code register (CCR))](https://de.wikipedia.org/wiki/Statusregister) CPU.
+* Wozu dient der [Stackpointer (auch Stackregister)] (https://en.wikipedia.org/wiki/Stack_register) CPU.
 * Zeichne und beschrifte den prinzipiellen Aufbau eines von [Von Neumann Rechners](https://de.wikipedia.org/wiki/Von-Neumann-Architektur)
+* Zeichne und beschrifte eine CPU ink. Leit- und Rechenwerk.
 * Was ist der Aufbau des Adressbusses, sowie des Datenbusses in einem Von Neumann Rechner?
 * Beschreibe die einzelnen Schritte des [Befehlszyklus (Fetch-Execute Cycle)](https://de.wikipedia.org/wiki/Befehlszyklus) einer CPU. 
 * Nenne drei Operationstypen für Maschinenbefehle.
