@@ -14,3 +14,4 @@ Stand: 12. Januar 2020
 ## Programmausführung und Hardware
 
 * Wozu dient der [Programmzeiger (auch Programmzähler, Befehlszähler, engl. program Counter)](https://de.wikipedia.org/wiki/Befehlszähler)
+* Zeichne und beschrifte den prinzipiellen Aufbau eines von [Von Neumann Rechners](https://de.wikipedia.org/wiki/Von-Neumann-Architektur)
