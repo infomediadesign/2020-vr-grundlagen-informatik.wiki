@@ -6,6 +6,8 @@ Dieses Wiki ist ein "lebendes Dokument" und wird im Verlauf der Kurses befüllt.
 
 ## [Vorlesungsfolien und weitere Materialien](https://drive.google.com/drive/folders/1F3SephCfNoTwxFy0GWXprtYlNuk-tYcs?usp=sharing)
 
+## [C Workshop](https://www.amigafuture.de/app.php/kb/viewarticle?a=4317)
+
 ## Logbuch
 
 [07.01.2020](07_01_2020)
