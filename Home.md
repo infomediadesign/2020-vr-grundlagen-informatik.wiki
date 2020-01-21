@@ -4,6 +4,8 @@ Dieses Wiki ist ein "lebendes Dokument" und wird im Verlauf der Kurses befüllt.
 
 ## [Übungsfragen](Übungsfragen)
 
+## [Vorlesungsfolien und weitere Materialien](https://drive.google.com/drive/folders/1F3SephCfNoTwxFy0GWXprtYlNuk-tYcs?usp=sharing)
+
 ## Logbuch
 
 [07.01.2020](07_01_2020)
