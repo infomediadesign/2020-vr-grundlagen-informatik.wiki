@@ -9,7 +9,7 @@ Anwendungsfragen betreffen die praktische Anwendung z.B. eines Werkzeugs. Sie so
 Es besteht kein Anspruch darauf, dass diese Übungsfragen den thematischen Umfang der Prüfung gänzlich erschließen.
 
 
-Stand: 12. Januar 2020
+Stand: 20. Januar 2020
 
 ## Programmausführung und Hardware
 
