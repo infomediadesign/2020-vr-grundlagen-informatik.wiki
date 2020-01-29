@@ -25,5 +25,7 @@ HTTP/1.1 200 OK
 Content-Length: 1234
 Content-Type: text/html
 
-(Payload, also Inhalt von /anzufragende/ressource.html)
+(Payload folgt hier, also Inhalt von /anzufragende/ressource.html)
 ```
+
+Weitere Infos z.B. auf Wikipedia: https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol
