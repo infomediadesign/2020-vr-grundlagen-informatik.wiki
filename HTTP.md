@@ -28,4 +28,14 @@ Content-Type: text/html
 (Payload folgt hier, also Inhalt von /anzufragende/ressource.html)
 ```
 
+## HTTPS
+
+Agiert als zusätzliche Schicht zwischen TCP und HTTP.
+
+1. SSL/TLS Protokoll: Geschützte Identifikation und Authentifizierung zwischen den Kommunikationspartnern.
+   - Server und (seltener) Clientzertifikate möglich.
+2. Erzeugung und Austausch eines symmetrischen Sitzungsschlüssels.
+3. Verschlüsselung der Kommunikation mit Hilfe des Sitzungsschlüssels.
+
+
 Weitere Infos z.B. auf Wikipedia: https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol
