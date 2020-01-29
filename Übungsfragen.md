@@ -121,6 +121,10 @@ Definiere die folgenden Begriffe:
 * Beschriften Sie nachfolgendes Netzdiagramm. Achtung: Router haben 2 IP Adressen. 
   * Für das interne Netzwerk ist ein beliebiges Klasse C Netz zu nehmen, die höchste IP im Netz soll dem Router zugeordnet werden. Geben Sie neben der IP auch die Subnetzmaske an.
   * In der DMZ stehen folgende IP's zur Verfügung: 193.197.74.49 bis 193.197.74.55 Die Netzmaske ist vorgegeben mit 255.255.255.253
+* Beschreibe den Ablauf einer HTTP Anfrage (Request-Response Zyklus) (---> [Vgl. Beispiel](https://github.com/infomediadesign/2020-vr-grundlagen-informatik/wiki/HTTP) )
+* Ordne den CRUD Operationen die HTTP Äquivalente zu (z.B. Create -> POST, Read -> GET)
+* TCP/IP Stack zeichnen/beschriften können
+
 
 ```
               XXXXX XXXXX XX
