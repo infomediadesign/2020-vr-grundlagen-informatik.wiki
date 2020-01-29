@@ -25,3 +25,5 @@ Dieses Wiki ist ein "lebendes Dokument" und wird im Verlauf der Kurses befüllt.
 [20.01.2020](20_02.2020)
 
 [21.01.2020](21_01.2020)
+
+[28.01.2020](28_01.2020)
