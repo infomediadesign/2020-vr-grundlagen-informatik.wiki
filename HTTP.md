@@ -38,4 +38,6 @@ Agiert als zusätzliche Schicht zwischen TCP und HTTP.
 3. Verschlüsselung der Kommunikation mit Hilfe des Sitzungsschlüssels.
 
 
-Weitere Infos z.B. auf Wikipedia: https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol
+## Weitere Infos 
+
+z.B. auf Wikipedia: https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol
