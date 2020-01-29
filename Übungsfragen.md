@@ -100,23 +100,24 @@ Definiere die folgenden Begriffe:
 * ~~Thread~~
 * Multiprozessing, ~~Multithreading~~
 * Virtueller Adressraum
-* ~~MMU
+* ~~MMU~~
 * Umgebungsvariable
 * System-Call (Systemaufruf)
 
 ## Verständnisfragen
 
 * Wie lässt sich ein multiclient-fähiger Socket-Server implementieren (Bsp. fork/exec)
-* Vergleichen Sie pipes und Sockets als Methode zur Interprozesskommunikation
-* Vergleichen Sie Shared-Memory und Sockets als Methode zur Interpresskommunikation
-* Gegeben sei das Netzwerk 192.168.7.0/24 - welches ist die erste, welche die letzte IP Adresse im Netz, welches ist die Broadcast-Adresse des Netzwerks?
-* Wie viel Bit stehen im Host-ID Bereich einer Klasse A IPv4 Adresse zur Verfügung?
-* Wie viel Bit stehen im Host-ID Bereich einer Klasse B IPv4 Adresse zur Verfügung?
-* Wie viel Bit stehen im Host-ID Bereich einer Klasse C IPv4 Adresse zur Verfügung?
+* ~~Vergleichen Sie pipes und Sockets als Methode zur Interprozesskommunikation~~
+* ~~Vergleichen Sie Shared-Memory und Sockets als Methode zur Interpresskommunikation~~
+* Gegeben sei das Netzwerk 192.168.7.0/24 - welches ist die erste, welche die letzte IP Adresse im Netz, welches ist die Broadcast-Adresse des Netzwerks? (In der Klausur wird der Host Bereich bekannt gegeben...)
+* ~~Wie viel Bit stehen im Host-ID Bereich einer Klasse A IPv4 Adresse zur Verfügung?~~
+* ~~Wie viel Bit stehen im Host-ID Bereich einer Klasse B IPv4 Adresse zur Verfügung?~~
+* ~~Wie viel Bit stehen im Host-ID Bereich einer Klasse C IPv4 Adresse zur Verfügung?~~
 * Gegeben sei die IP Adresse 192.168.0.1 Subnetzmaske 255.255.255.0
-  * Handelt es sich um eine private, oder öffentliche IP Adresse?
+  * ~~Handelt es sich um eine private, oder öffentliche IP Adresse?~~
   * Zu welchem Netzwerk gehört die Adresse? 
-  * Wie ist der Host-IP Bereich des zugehörigen Netzes?
+  * ~~Wie ist der Host-IP Bereich des zugehörigen Netzes?~~
+  * Welches ist die erste/letzte Adresse, welches die Broadcast Adresse des Netzes
 * Beschriften Sie nachfolgendes Netzdiagramm. Achtung: Router haben 2 IP Adressen. 
   * Für das interne Netzwerk ist ein beliebiges Klasse C Netz zu nehmen, die höchste IP im Netz soll dem Router zugeordnet werden. Geben Sie neben der IP auch die Subnetzmaske an.
   * In der DMZ stehen folgende IP's zur Verfügung: 193.197.74.49 bis 193.197.74.55 Die Netzmaske ist vorgegeben mit 255.255.255.253
@@ -164,15 +165,15 @@ Definiere die folgenden Begriffe:
                   +-------+           +-------+
 ```
 
-* Was ist historisch betrachtet der Hintergrund der Einführung von Hochsprachen, bzw. sogenannter problemorientierter Sprachen?
+* ~~Was ist historisch betrachtet der Hintergrund der Einführung von Hochsprachen, bzw. sogenannter problemorientierter Sprachen?~~
 * Wie unterscheiden sich Assemblercode und Hochsprachencode voneinander?
 * Was ist der Unterschied zwischen einem Compiler und einem Interpreter?
-* Warum lässt sich beim Disassemblieren eines Maschinencodeprogramms nicht eins zu eins der original C Code wieder herstellen?
-* Warum gibt es in Maschinensprache keine Variablen?
+* ~~Warum lässt sich beim Disassemblieren eines Maschinencodeprogramms nicht eins zu eins der original C Code wieder herstellen?~~
+* ~~Warum gibt es in Maschinensprache keine Variablen?~~
 * Erläutern Sie den Ablauf der Befehlsausführung einer CPU.
 * Welche Segmente gehören laufenden Programm?
 * Erklären Sie: Welche Segmente eines Programms haben eine feste, welche eine dynamische Größe und warum?
-* Was passiert, wenn der gesamte Speicher durch Stack und Heap "aufgebraucht" ist?
+* ~~Was passiert, wenn der gesamte Speicher durch Stack und Heap "aufgebraucht" ist?~~
 * Was bedeutet "last-in first-out"?
 * Wie unterscheiden sich Call-by-Value und Call-by-Reference/Kopie des Zeigers (Adresse) bei der Parameterübergabe
 * Wie ist ein Stackframe aufgebaut?
@@ -187,17 +188,17 @@ Definiere die folgenden Begriffe:
 * Wie unterscheidet sich eine Objektdatei zu einer statischen Bibliothek (Link-Library)?
 * Wie unterscheiden sich statische und dynamische und dynamisch nachladbare Bibliotheken?
 * Gibt es auf Maschinenebene "Variablen"? Warum?
-* Erklären Sie die prinziepiellen Aufgaben eines Scanners (ggf. an Beispielen).
-* Erklären Sie die prinziepiellen Aufgaben eines Parsers (ggf. an Beispielen).
-* Erklären Sie an einem Beispiel: Was macht der Compiler in der Codeoptimierungsphase?
-* Was macht ein Interpreter anstelle der Codegenerierung?
+* ~~Erklären Sie die prinziepiellen Aufgaben eines Scanners (ggf. an Beispielen).~~
+* ~~Erklären Sie die prinziepiellen Aufgaben eines Parsers (ggf. an Beispielen).~~
+* ~~Erklären Sie an einem Beispiel: Was macht der Compiler in der Codeoptimierungsphase?~~
+* ~~Was macht ein Interpreter anstelle der Codegenerierung?~~
 * Welche Vor- und Nachteile haben statische gegenüber dynamische Bibliotheken?
-* Wie unterscheiden sich Prozesse und Threads voneinander?
-* Welche Vorteile haben Threads gegenüber Prozessen? (Und umgekehrt)
-* Wie unterscheiden sich kernelbasierte gegenüber userspcacebasierten Threads?
-* Erklären Sie das Lost-Update Problem an einem Beispiel.
-* Erklären Sie das Inconsistent-Read Problem an einem Beispiel.
-* Welche Prozess-/Threadzustände gibt es?
+* ~~Wie unterscheiden sich Prozesse und Threads voneinander?~~
+* ~~Welche Vorteile haben Threads gegenüber Prozessen? (Und umgekehrt)~~
+* ~~Wie unterscheiden sich kernelbasierte gegenüber userspcacebasierten Threads?~~
+* ~~Erklären Sie das Lost-Update Problem an einem Beispiel.~~
+* ~~Erklären Sie das Inconsistent-Read Problem an einem Beispiel.~~
+* Welche Prozess-/~~Threadzustände~~ gibt es?
 * Wie unterscheidet sich nicht verdrängendes von verdrängendem Multitasking?
 * Erklären Sie Round-Robin Scheduling (Graphik)
 * Was gehört alles zu einem Kontext eines Prozesses?
