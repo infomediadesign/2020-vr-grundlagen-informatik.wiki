@@ -9,7 +9,7 @@ Anwendungsfragen betreffen die praktische Anwendung z.B. eines Werkzeugs. Sie so
 Es besteht kein Anspruch darauf, dass diese Übungsfragen den thematischen Umfang der Prüfung gänzlich erschließen.
 
 
-Stand: 20. Januar 2020
+Stand: 29. Januar 2020
 
 ## Programmausführung und Hardware
 
@@ -28,36 +28,36 @@ Stand: 20. Januar 2020
 
 Definiere die folgenden Begriffe:
 
-* OSI-Modell
-* TCP Stack
+* ~~OSI-Modell~~
+* TCP/IP Stack
 * TCP, UDP, IP
 * Anwendungsschicht/Anwendungsschichtprotokoll
 * Transportschicht
-* Netzwerkschicht
+* ~~Netzwerkschicht~~
 * IPv4 Adresse
-* Loopback-Adresse
-* Statische IP
-* Dynamische IP
-* DHCP, DNS
+* Loopback-Adresse (Localhost, also 127.0.0.1)
+* Statische IP Adresse
+* Dynamische IP Adresse
+* ~~DHCP, DNS~~
 * Portnummer
 * Broadcastadresse
-* Hostname/Domainname
-* Nameserver
-* Netzwerkklassen A-C (Bereiche)
-* Bereiche für nicht-öffentliche IP Adressen
-* Hub, Switch, Router, Gateway
-* Ablauf socketbasierte Client-Server Anwendung
+* ~~Hostname/Domainname~~
+* ~~Nameserver~~
+* ~~Netzwerkklassen A-C (Bereiche)~~
+* ~~Bereiche für nicht-öffentliche IP Adressen~~
+* ~~Hub, Switch, Router, Gateway~~
+* Ablauf socketbasierten Client-Server Anwendung
 * Ablauf HTTP Request
-* HTTP Status Code
-* Nenne 3 Anwendungsschichtprotokolle
+* HTTP Status Code (200, 404, 500)
+* Nenne 3 Anwendungsschichtprotokolle (z.B. HTTP, SSH, FTP, SMTP, ...)
 
 * Assembler, Assemblercode
 * Maschinensprache/Maschinencode
 * Hochsprache
-* Compiler, Cross-Copiler, Transpiler
-* Interpreter
-* Bytecode-Interpreter
-* Bytecode
+* ~~Compiler, Cross-Copiler, Transpiler~~
+* ~~Interpreter~~
+* ~~Bytecode-Interpreter~~
+* ~~Bytecode~~
 * CPU
 * Bussystem
 * Arbeitsspeicher
@@ -86,21 +86,21 @@ Definiere die folgenden Begriffe:
 * Aufrufkonvention
 * Register
 * Stackframe
-* Scanner
-* Parser
-* Lexikalische, syntaktische u. semantische Analyse
+* ~~Scanner~~
+* ~~Parser~~
+* ~~Lexikalische, syntaktische u. semantische Analyse~~
 * DLL, SO (Shared Object)
 * dynamisch nachladbare Bibliothek
 * dynamische Bibliothek
 * statische Bibliothek
-* Plugin
-* Optimierungsphase
-* Codeerzeugung
+* ~~Plugin~~
+* ~~Optimierungsphase~~
+* ~~Codeerzeugung~~
 * Prozess
-* Thread
-* Multiprozessing, Multithreading
+* ~~Thread~~
+* Multiprozessing, ~~Multithreading~~
 * Virtueller Adressraum
-* MMU
+* ~~MMU
 * Umgebungsvariable
 * System-Call (Systemaufruf)
 
