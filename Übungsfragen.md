@@ -175,7 +175,7 @@ Definiere die folgenden Begriffe:
 * ~~Warum lässt sich beim Disassemblieren eines Maschinencodeprogramms nicht eins zu eins der original C Code wieder herstellen?~~
 * ~~Warum gibt es in Maschinensprache keine Variablen?~~
 * Erläutern Sie den Ablauf der Befehlsausführung einer CPU.
-* Welche Segmente gehören laufenden Programm?
+* Welche Segmente gehören zu einem laufenden Programm?
 * Erklären Sie: Welche Segmente eines Programms haben eine feste, welche eine dynamische Größe und warum?
 * ~~Was passiert, wenn der gesamte Speicher durch Stack und Heap "aufgebraucht" ist?~~
 * Was bedeutet "last-in first-out"?
