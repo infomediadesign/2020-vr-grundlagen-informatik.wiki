@@ -28,24 +28,24 @@ Stand: 29. Januar 2020
 
 Definiere die folgenden Begriffe:
 
-* ~~OSI-Modell~~
+* OSI-Modell
 * TCP/IP Stack
 * TCP, UDP, IP
 * Anwendungsschicht/Anwendungsschichtprotokoll
 * Transportschicht
-* ~~Netzwerkschicht~~
+* Netzwerkschicht
 * IPv4 Adresse
 * Loopback-Adresse (Localhost, also 127.0.0.1)
 * Statische IP Adresse
 * Dynamische IP Adresse
-* ~~DHCP, DNS~~
+* DHCP, DNS
 * Portnummer
 * Broadcastadresse
-* ~~Hostname/Domainname~~
-* ~~Nameserver~~
-* ~~Netzwerkklassen A-C (Bereiche)~~
-* ~~Bereiche für nicht-öffentliche IP Adressen~~
-* ~~Hub, Switch, Router, Gateway~~
+* Hostname/Domainname
+* Nameserver
+* Netzwerkklassen A-C (Bereiche)
+* ~~Bereiche für nicht-öffentliche IP Adressen kennen~~
+* Hub, Switch, Router, Gateway
 * Ablauf socketbasierten Client-Server Anwendung
 * Ablauf HTTP Request
 * HTTP Status Code (200, 404, 500)
@@ -54,10 +54,10 @@ Definiere die folgenden Begriffe:
 * Assembler, Assemblercode
 * Maschinensprache/Maschinencode
 * Hochsprache
-* ~~Compiler, Cross-Copiler, Transpiler~~
-* ~~Interpreter~~
-* ~~Bytecode-Interpreter~~
-* ~~Bytecode~~
+* Compiler, Cross-Copiler, Transpiler
+* Interpreter
+* Bytecode-Interpreter
+* Bytecode
 * CPU
 * Bussystem
 * Arbeitsspeicher
@@ -93,12 +93,12 @@ Definiere die folgenden Begriffe:
 * dynamisch nachladbare Bibliothek
 * dynamische Bibliothek
 * statische Bibliothek
-* ~~Plugin~~
+* Plugin
 * ~~Optimierungsphase~~
 * ~~Codeerzeugung~~
 * Prozess
-* ~~Thread~~
-* Multiprozessing, ~~Multithreading~~
+* Thread
+* Multiprozessing, Multithreading
 * Virtueller Adressraum
 * ~~MMU~~
 * Umgebungsvariable
@@ -107,7 +107,7 @@ Definiere die folgenden Begriffe:
 ## Verständnisfragen
 
 * Wie lässt sich ein multiclient-fähiger Socket-Server implementieren (Bsp. fork/exec)
-* ~~Vergleichen Sie pipes und Sockets als Methode zur Interprozesskommunikation~~
+* Vergleichen Sie pipes und Sockets als Methode zur Interprozesskommunikation
 * ~~Vergleichen Sie Shared-Memory und Sockets als Methode zur Interpresskommunikation~~
 * Gegeben sei das Netzwerk 192.168.7.0/24 - welches ist die erste, welche die letzte IP Adresse im Netz, welches ist die Broadcast-Adresse des Netzwerks? (In der Klausur wird der Host Bereich bekannt gegeben...)
 * ~~Wie viel Bit stehen im Host-ID Bereich einer Klasse A IPv4 Adresse zur Verfügung?~~
@@ -116,7 +116,7 @@ Definiere die folgenden Begriffe:
 * Gegeben sei die IP Adresse 192.168.0.1 Subnetzmaske 255.255.255.0
   * ~~Handelt es sich um eine private, oder öffentliche IP Adresse?~~
   * Zu welchem Netzwerk gehört die Adresse? 
-  * ~~Wie ist der Host-IP Bereich des zugehörigen Netzes?~~
+  * Wie ist der Host-IP Bereich des zugehörigen Netzes?
   * Welches ist die erste/letzte Adresse, welches die Broadcast Adresse des Netzes
 * Beschriften Sie nachfolgendes Netzdiagramm. Achtung: Router haben 2 IP Adressen. 
   * Für das interne Netzwerk ist ein beliebiges Klasse C Netz zu nehmen, die höchste IP im Netz soll dem Router zugeordnet werden. Geben Sie neben der IP auch die Subnetzmaske an.
@@ -169,7 +169,7 @@ Definiere die folgenden Begriffe:
                   +-------+           +-------+
 ```
 
-* ~~Was ist historisch betrachtet der Hintergrund der Einführung von Hochsprachen, bzw. sogenannter problemorientierter Sprachen?~~
+* Was ist historisch betrachtet der Hintergrund der Einführung von Hochsprachen, bzw. sogenannter problemorientierter Sprachen?
 * Wie unterscheiden sich Assemblercode und Hochsprachencode voneinander?
 * Was ist der Unterschied zwischen einem Compiler und einem Interpreter?
 * ~~Warum lässt sich beim Disassemblieren eines Maschinencodeprogramms nicht eins zu eins der original C Code wieder herstellen?~~
@@ -177,7 +177,7 @@ Definiere die folgenden Begriffe:
 * Erläutern Sie den Ablauf der Befehlsausführung einer CPU.
 * Welche Segmente gehören zu einem laufenden Programm?
 * Erklären Sie: Welche Segmente eines Programms haben eine feste, welche eine dynamische Größe und warum?
-* ~~Was passiert, wenn der gesamte Speicher durch Stack und Heap "aufgebraucht" ist?~~
+* Was passiert, wenn der gesamte Speicher durch Stack und Heap "aufgebraucht" ist?
 * Was bedeutet "last-in first-out"?
 * Wie unterscheiden sich Call-by-Value und Call-by-Reference/Kopie des Zeigers (Adresse) bei der Parameterübergabe
 * Wie ist ein Stackframe aufgebaut?
@@ -198,7 +198,7 @@ Definiere die folgenden Begriffe:
 * ~~Was macht ein Interpreter anstelle der Codegenerierung?~~
 * Welche Vor- und Nachteile haben statische gegenüber dynamische Bibliotheken?
 * ~~Wie unterscheiden sich Prozesse und Threads voneinander?~~
-* ~~Welche Vorteile haben Threads gegenüber Prozessen? (Und umgekehrt)~~
+*  Welche Vorteile haben Threads gegenüber Prozessen? (Und umgekehrt)
 * ~~Wie unterscheiden sich kernelbasierte gegenüber userspcacebasierten Threads?~~
 * ~~Erklären Sie das Lost-Update Problem an einem Beispiel.~~
 * ~~Erklären Sie das Inconsistent-Read Problem an einem Beispiel.~~
